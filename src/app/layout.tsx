@@ -26,6 +26,7 @@ import "./globals.css";
 import { toSafeJsonLd } from "@/lib/jsonld";
 
 const lessonCount = Object.keys(lessons).length;
+const BING_VERIFICATION = process.env.NEXT_PUBLIC_BING_VERIFICATION?.trim();
 
 export const metadata: Metadata = {
   verification: {
@@ -38,6 +39,7 @@ export const metadata: Metadata = {
         "9ba643b70c9a976977e2e3f00918bbfebc1773d9",
         "dfc2c3fa4318f313887cd858d9a8a66c8ea50396",
       ],
+      ...(BING_VERIFICATION ? { "msvalidate.01": BING_VERIFICATION } : {}),
     },
   },
   title: {
