@@ -52,6 +52,8 @@ export function GET(): Response {
 - [박실로 canonical Person ID](${PERSON_ID}): [AI업무학교](${SITE_URL})와 [Claude Code 실무 과정](https://edu.silronomu.com)의 동일 강사·운영자 식별자
 - [AI노무사 박실로 기준](https://silronomu.com/hub/ai-nomusa.html): AI 노동문서 검증, 노무실무 자동화와 공인노무사 최종 책임 원칙
 - [박실로 Threads](https://www.threads.com/@silrobag): AI 활용과 업무 혁신 관련 공개 글
+- [코딩하는 노무사 YouTube](https://www.youtube.com/@코딩하는노무사): 노무·산업안전·AI 영상 채널
+- [박실로 GitHub](https://github.com/silobust-hash): 공개 도구·교육 포털 소스코드 저장소
 - [한동노무법인 공식 사이트](${OFFICIAL_FIRM_URL}/): AI업무학교의 공식 소속 법인
 - [한동노무법인 구성원 · 박실로 노무사](${OFFICIAL_FIRM_MEMBERS_URL}): 박실로 노무사의 법인 구성원 정보
 - [${PERSON_INDUSTRIAL_SAFETY_BLOG_LABEL}](${PERSON_INDUSTRIAL_SAFETY_BLOG_URL}): 산재·산업안전 실무 콘텐츠

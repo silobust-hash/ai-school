@@ -30,9 +30,11 @@ export const PERSON_SAME_AS = [
   PERSON_DAANGN_LOCAL_PROFILE_URL,
   "https://blog.naver.com/5215678",
   "https://silronomusa.blogspot.com/",
-  "https://www.facebook.com/people/박실로/100063776575717/",
+  "https://www.facebook.com/people/%EB%B0%95%EC%8B%A4%EB%A1%9C/100063776575717/",
   "https://www.instagram.com/silrobag/",
   "https://www.threads.com/@silrobag",
   "https://www.youtube.com/@코딩하는노무사",
   "https://www.linkedin.com/in/%EC%8B%A4%EB%A1%9C-%EB%B0%95-385a1a104",
+  "https://github.com/silobust-hash",
+  "https://namu.wiki/w/%EB%B0%95%EC%8B%A4%EB%A1%9C%20%EB%85%B8%EB%AC%B4%EC%82%AC",
 ];
