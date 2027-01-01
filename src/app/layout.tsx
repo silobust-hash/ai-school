@@ -26,6 +26,7 @@ import "./globals.css";
 import { toSafeJsonLd } from "@/lib/jsonld";
 
 const lessonCount = Object.keys(lessons).length;
+const BING_VERIFICATION = process.env.NEXT_PUBLIC_BING_VERIFICATION?.trim();
 
 export const metadata: Metadata = {
   verification: {
@@ -38,6 +39,7 @@ export const metadata: Metadata = {
         "9ba643b70c9a976977e2e3f00918bbfebc1773d9",
         "dfc2c3fa4318f313887cd858d9a8a66c8ea50396",
       ],
+      ...(BING_VERIFICATION ? { "msvalidate.01": BING_VERIFICATION } : {}),
     },
   },
   title: {
@@ -132,12 +134,21 @@ const personJsonLd = {
   "@type": "Person",
   "@id": PERSON_ID,
   name: "박실로",
-  alternateName: ["박실로 노무사", "AI노무사 박실로", "Park Silro", "실로노무사"],
+  alternateName: [
+    "박실로 노무사",
+    "박실로 공인노무사",
+    "코딩하는 노무사",
+    "방법을 찾아주는 노무사",
+    "AI노무사 박실로",
+    "실로노무사",
+    "Park Sillo",
+    "Park Silro",
+  ],
   jobTitle: "공인노무사",
   worksFor: { "@id": HANDONG_ORGANIZATION_ID },
   affiliation: { "@id": AI_SCHOOL_ORGANIZATION_ID },
   knowsAbout: KNOWS_ABOUT,
-  description: "19년 노동실무를 바탕으로 AI 노동문서 검증과 노무실무 자동화를 연구하고, 비개발자를 위한 AI 실무 교육 콘텐츠를 운영하는 공인노무사입니다.",
+  description: "2007년 공인노무사 자격 취득 이후 쌓은 노동실무를 바탕으로 AI 노동문서 검증과 노무실무 자동화를 연구하고, 비개발자를 위한 AI 실무 교육 콘텐츠를 운영하는 공인노무사입니다.",
   url: "https://silronomu.com",
   mainEntityOfPage: "https://silronomu.com/",
   subjectOf: [
